@@ -9,6 +9,11 @@ ENTRY = "By 31 December 2027, Bitcoin will close above $250,000, and the same ba
 
 
 def main():
+    # Self-check the competition gate before writing: one sentence,
+    # 1-200 characters, not only whitespace.
+    assert 1 <= len(ENTRY) <= 200, "entry must be 1-200 characters"
+    assert ENTRY.strip(), "entry must not be only whitespace"
+    assert ENTRY.count(".") == 1 and ENTRY.endswith("."), "entry must be one sentence"
     here = os.path.dirname(os.path.abspath(__file__))
     # The grader runs the program with the repository mounted read-only and
     # sets MAKEFUN_OUTPUT_DIR to its writable output folder; honour it so

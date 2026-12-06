@@ -10,6 +10,8 @@ One bold, checkable line about Bitcoin in 2027: BTC closes the year above $250,0
 
 > By 31 December 2027, Bitcoin will close above $250,000, and the same banks that called it a bubble will sell it to their own clients as digital gold.
 
+The entry is one sentence of 149 characters: a dated, checkable price call ($250,000 by 31 December 2027) with the twist that the banks which mocked Bitcoin end up selling it as digital gold.
+
 ## Run it
 
 ```sh
